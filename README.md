@@ -4,10 +4,11 @@
 
 <p align="center">
   <a href="https://ferb22.github.io/">
-    <img src="https://img.shields.io/badge/Portafolio%20web-ferb22.github.io-38bdf8?style=for-the-badge&logo=google-chrome&logoColor=0b0f17" alt="Portafolio web" />
+    <img src="./assets/btn-portafolio.svg" alt="Portafolio web" />
   </a>
+  &nbsp;
   <a href="https://www.instagram.com/herr_ferb/?hl=es-la">
-    <img src="https://img.shields.io/badge/Instagram-@herr__ferb-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="./assets/btn-instagram.svg" alt="Instagram" />
   </a>
 </p>
 
