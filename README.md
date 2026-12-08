@@ -53,6 +53,6 @@ Hola, soy **FerB22**. Desarrollo aplicaciones móviles, herramientas de escritor
 ### Estadísticas de GitHub
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=FerB22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=38bdf8&icon_color=818cf8&text_color=e6edf3&locale=es" alt="Estadísticas de GitHub de FerB22" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FerB22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=38bdf8&text_color=e6edf3&locale=es" alt="Lenguajes más usados por FerB22" />
+  <img src="./assets/stats-github.svg" alt="Estadísticas de GitHub de FerB22" />
+  <img src="./assets/stats-langs.svg" alt="Lenguajes más usados por FerB22" />
 </div>
